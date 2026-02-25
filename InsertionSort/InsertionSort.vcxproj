@@ -16,6 +16,7 @@
     <ProjectGuid>{759ea6a6-10cb-475f-8d0e-b374bf56637c}</ProjectGuid>
     <RootNamespace>InsertionSort</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>03.InsertionSort</ProjectName>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
