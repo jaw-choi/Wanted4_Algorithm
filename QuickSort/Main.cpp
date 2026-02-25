@@ -18,6 +18,8 @@ void PrintArray(int* array, int length)
     std::cout << "\n";
 }
 
+
+
 // 파티션 함수.
 // - 기준점-Pivot 선택 및 분할 함수.
 int Partition(int* array, int left, int right)
