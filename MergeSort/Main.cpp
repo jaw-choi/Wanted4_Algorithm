@@ -66,6 +66,7 @@ void MergeSort(int* array, int length)
     // 배열 나누기.
     int mid = length / 2;
 
+    // Splice
     // 나눠서 저장할 배열 선언 (공간 사용).
     int* leftArray = new int[mid];
     int* rightArray = new int[length - mid];
@@ -74,12 +75,14 @@ void MergeSort(int* array, int length)
     memcpy(leftArray, array, sizeof(int) * mid);
     memcpy(rightArray, (array + mid), sizeof(int) * (length - mid));
 
+    // Sort
     // 왼쪽 배열 병합 정렬 (재귀).
     MergeSort(leftArray, mid);
 
     // 오른쪽 배열 병합 정렬 (재귀).
     MergeSort(rightArray, (length - mid));
 
+    // Merge
     // 병합.
     Merge(array, leftArray, mid, rightArray, (length - mid));
 
