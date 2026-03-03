@@ -21,6 +21,8 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "08.HeapSort", "08.HeapSort\
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "09.AStarPathFinding", "AStarPathFinding\AStarPathFinding.vcxproj", "{F9F1CFB4-E3FA-4DC8-BBA7-C9FCF9BFA130}"
 EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "10.QuadTree", "QuadTree\QuadTree.vcxproj", "{C89AFC8F-9FDD-4399-8BC5-6983D847A97C}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|x64 = Debug|x64
@@ -63,6 +65,10 @@ Global
 		{F9F1CFB4-E3FA-4DC8-BBA7-C9FCF9BFA130}.Debug|x64.Build.0 = Debug|x64
 		{F9F1CFB4-E3FA-4DC8-BBA7-C9FCF9BFA130}.Release|x64.ActiveCfg = Release|x64
 		{F9F1CFB4-E3FA-4DC8-BBA7-C9FCF9BFA130}.Release|x64.Build.0 = Release|x64
+		{C89AFC8F-9FDD-4399-8BC5-6983D847A97C}.Debug|x64.ActiveCfg = Debug|x64
+		{C89AFC8F-9FDD-4399-8BC5-6983D847A97C}.Debug|x64.Build.0 = Debug|x64
+		{C89AFC8F-9FDD-4399-8BC5-6983D847A97C}.Release|x64.ActiveCfg = Release|x64
+		{C89AFC8F-9FDD-4399-8BC5-6983D847A97C}.Release|x64.Build.0 = Release|x64
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
