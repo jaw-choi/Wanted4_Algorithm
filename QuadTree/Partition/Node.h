@@ -37,12 +37,32 @@ class Node
 {
 public:
     Node(const Bounds& bounds, int depth = 0);
+    ~Node();
+
+    // 삽입
+    void Insert(Node* node);
+
+    // 질의(Query-물어보기).
+    void Query(const Bounds& bounds, std::vector<Node>*& possibleNodes);
+
+    void Clear();
+
+    //Getter
+    inline const Bounds& GetBounds() const{ return bounds; }
+
+    inline const std::vector<Node*>& Points() const { return points; }
+
+    //자식노드
+    inline Node* TopLeft() const { return topLeft; }
+    inline Node* TopRight() const { return topRight; }
+    inline Node* BottomLeft() const { return bottomLeft; }
+    inline Node* BottomRight() const { return bottomRight; }
 private:
     // 4 분할 함수.
     bool Subdivide();
 
     // 영역이 분할 됐는지 여부 확인 함수.
-    bool IsDivide();
+    bool IsDivided();
 
     // 전달된 영역과 겹치는 영역을 반환하는 함수.
     NodeIndex TestRegion(const Bounds& bonunds);
